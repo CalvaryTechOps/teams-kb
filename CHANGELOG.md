@@ -8,6 +8,25 @@ listed under **Upgrade notes** in each release.
 
 ## [Unreleased]
 
+### Upgrade notes
+
+- Run `npm install` after pulling. No migrations and no new environment
+  variables: the better-auth plugin schemas are unchanged at 1.7.30.
+
+### Security
+
+- Dependency updates for the open Dependabot alerts: Next.js 16.5.1
+  (image-optimization and Server Action fixes, and sharp 0.35.6), better-auth
+  and every `@better-auth/*` plugin 1.7.30 together, `@modelcontextprotocol/server`
+  2.5 (request size limits on `/api/mcp`), `ws` 8.23, `zod` 4.6.7, and the
+  transitive `undici`, `dompurify`, `fast-xml-parser` and `cross-spawn`. Dev
+  tooling: `happy-dom` 21, `vitest` 5.1, `vite` 8.4, `minimatch`.
+- `package.json` overrides pin `better-call` to 1.4.6 so better-auth and its
+  plugins share one copy, and lift the `zod` that `@vercel/blob` pulls in
+  through `@vercel/cli-config`.
+- Still open: a low-severity KaTeX advisory reached through mermaid, which
+  needs the mermaid 12 major upgrade.
+
 ## [0.4.0] - 2026-09-28
 
 ### Upgrade notes
