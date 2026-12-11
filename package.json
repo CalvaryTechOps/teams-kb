@@ -24,7 +24,7 @@
     "@blocknote/xl-multi-column": "0.54.2",
     "@mantine/core": "^9.6.0",
     "@mantine/hooks": "^9.6.0",
-    "@modelcontextprotocol/server": "^2.0.0",
+    "@modelcontextprotocol/server": "^2.3.0",
     "@neondatabase/serverless": "^1.1.0",
     "@vercel/blob": "^2.8.0",
     "better-auth": "^1.7.1",
